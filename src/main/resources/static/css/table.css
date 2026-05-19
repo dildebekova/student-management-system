@@ -1,0 +1,61 @@
+table {
+	margin: 28px auto 0;
+	border: 1px solid #e9d5ff;
+	border-collapse: collapse;
+	font-size: 16px;
+	background-color: #ffffff;
+	border-radius: 14px;
+	overflow: hidden;
+	box-shadow: 0 12px 28px rgba(88, 28, 135, 0.12);
+}
+
+thead {
+	height: 52px;
+	text-align: left;
+}
+
+th {
+	background: linear-gradient(90deg, #a855f7 0%, #7e22ce 100%);
+	color: #f8fafc;
+	font-weight: 600;
+}
+
+th,td {
+	width: 15vw;
+	padding: 12px 10px;
+}
+
+#table-top-left {
+	border-top-left-radius: 8px;
+}
+
+#table-top-right {
+	border-top-right-radius: 8px;
+}
+
+tr {
+	height: 52px;
+	background-color: #fdfaff;
+}
+
+
+tr:nth-child(even) {
+	background-color: #f8f0ff;
+}
+
+tr:hover {
+	background-color: #f3e8ff;
+}
+
+.long-cell {
+	width: 20vw !important;
+}
+
+.longer-cell {
+	width: 25vw !important;
+	min-width: 200px !important;
+}
+
+.short-cell {
+	width: 10vw;
+}

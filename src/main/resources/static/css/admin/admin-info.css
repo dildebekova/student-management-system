@@ -1,0 +1,73 @@
+h3 {
+	text-align: center;
+	font-size: 24px;
+}
+
+
+.content {
+	padding: 0;
+}
+
+
+.card-container {
+	width: 75%;
+	max-width: 750px;
+    margin: auto;
+}
+
+.card {
+	display: inline-block;
+	line-height: 90px;
+    width: 30%;
+    max-width: 250px;
+    min-width: 160px;
+    text-align: center;
+	background: linear-gradient(90deg, #a855f7 0%, #7e22ce 100%);
+	border-radius: 12px;
+    margin: 1.4%;
+	box-shadow: 0 10px 24px rgba(126, 34, 206, 0.22);
+}
+
+.card i {
+	width: 40px;
+    line-height: 40px;
+    border-radius: 100px;
+	background-color: #faf5ff;
+    margin-right: 1vw;
+}
+
+.card span {
+	font-size: 20px;
+	color: #f7f8fa;
+}
+
+#students {
+	background: linear-gradient(90deg, #c026d3 0%, #9333ea 100%);
+}
+
+#teachers {
+	background: linear-gradient(90deg, #be185d 0%, #9d174d 100%);
+}
+
+.fa-user {
+	font-size: 20px !important;
+}
+
+.fa-user-secret {
+	font-size: 20px !important;
+}
+
+.fa-pencil {
+	font-size: 20px !important;
+}
+
+
+@media screen and (max-width: 557px) {
+  .card-container {
+  	width: 165px;
+  }
+  
+  .card {
+  	margin-bottom: 10px;
+  }
+}
